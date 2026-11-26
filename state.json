@@ -1,5 +1,7 @@
 {
-  "notified": [],
+  "notified": [
+    "garden/avengers_doomsday_3d_atmos"
+  ],
   "fails": 0,
   "fail_alerted": false
 }
